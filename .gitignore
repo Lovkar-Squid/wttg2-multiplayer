@@ -1,0 +1,20 @@
+# Never commit game code or game files (decompiled sources stay outside the repository)
+decompiled/
+*.dll
+*.pdb
+*.exe
+!libs/README.md
+bin/
+obj/
+artifacts/
+TestResults/
+.vs/
+*.user
+.env
+*.key
+
+# Local game path (see GamePaths.props.example)
+GamePaths.props
+
+# Packages built by tools/package.ps1
+dist/

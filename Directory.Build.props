@@ -1,0 +1,18 @@
+<Project>
+  <!-- Shared settings for every project in the repo. -->
+  <PropertyGroup>
+    <LangVersion>7.3</LangVersion>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <Deterministic>true</Deterministic>
+    <TreatWarningsAsErrors>false</TreatWarningsAsErrors>
+    <ModVersion>0.15.2</ModVersion>
+  </PropertyGroup>
+
+  <!-- Local game path (gitignored). Copy GamePaths.props.example to GamePaths.props and edit it. -->
+  <Import Project="$(MSBuildThisFileDirectory)GamePaths.props" Condition="Exists('$(MSBuildThisFileDirectory)GamePaths.props')" />
+
+  <PropertyGroup>
+    <GameDir Condition="'$(GameDir)' == ''">$(WTTG2_GAME_DIR)</GameDir>
+  </PropertyGroup>
+</Project>

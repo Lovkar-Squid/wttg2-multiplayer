@@ -1,0 +1,11 @@
+<Project>
+  <!--
+    Copy this file to GamePaths.props (same folder) and set GameDir to your Welcome to the Game II install
+    (the folder that contains WTTG2.exe). GamePaths.props is gitignored; never commit it.
+    Alternative: set the environment variable WTTG2_GAME_DIR.
+    BepInEx 5 must already be installed there (BepInEx/core/BepInEx.dll is referenced from it).
+  -->
+  <PropertyGroup>
+    <GameDir>C:\Program Files (x86)\Steam\steamapps\common\Welcome to the Game II</GameDir>
+  </PropertyGroup>
+</Project>
