@@ -249,7 +249,7 @@ Logs: `BepInEx\LogOutput.log` and `BepInEx\wttg2mp\log-<process id>.txt` in the 
 The mod is free and stays free. If you want to support the work:
 
 - Patreon: <https://www.patreon.com/cw/Lovkar>
-- Ko-fi: TODO (link follows)
+- Ko-fi: https://ko-fi.com/lovkar
 
 ## Building from source
 
