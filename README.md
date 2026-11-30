@@ -1,4 +1,4 @@
-# WTTG2 Multiplayer: Night Shift
+# WTTG2 Multiplayer-Night Shift
 
 > Not related to the other "WTTG2 Multiplayer" co-op mod by CringyG / RaiiNz (up to four players in one shared run). Night Shift is a separate project with asymmetric roles.
 
@@ -142,7 +142,7 @@ Do this on **both** PCs.
 1. Download `WTTG2MP-0.15.2-installer.zip` from the Releases page and unzip it somewhere (not into the game folder).
 2. Double-click **`Install.bat`**. It finds the game through Steam, downloads BepInEx 5 x64 from its official GitHub release
    if BepInEx is missing, and copies the mod. It is a plain `.bat` and `.ps1` script: you can read it before you run it.
-3. Start the game from Steam. On the title screen the **WTTG2 Multiplayer: Night Shift** panel appears in the top-left corner. **F8**
+3. Start the game from Steam. On the title screen the **WTTG2 Multiplayer-Night Shift** panel appears in the top-left corner. **F8**
    shows or hides it.
 
 **By hand**
